@@ -1,0 +1,1 @@
+![Parameters of DS1.5](https://github.com/lykaust15/DeepSimulator/blob/master/example/parameters_ds1.5.png)
